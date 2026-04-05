@@ -79,10 +79,10 @@
 } 
 
 .main-bar{
-    height: 59px;
+    height: 90px;
     display: flex;
     justify-content: space-between;
-    background-color: rgb(227, 244, 244);
+    background-color: white
 }
 
 /* Style the search box inside the navigation bar */
@@ -94,6 +94,7 @@
   font-size: 17px;
   border-radius: 30px;
   width: 500px;
+  background-color: rgb(227, 244, 244);
 }
 
 .bar-container{
@@ -106,8 +107,8 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    background-color:  rgb(227, 244, 244);;
-    height: 85px;
+    background-color:  white;
+    height: 120px;
 }
 
 .name-bar{
@@ -139,3 +140,97 @@
     cursor: pointer;
     margin: 10px;
 }
+
+.main-headings{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 40px;
+    padding-right: 180px;
+    padding-top: 15px;
+}
+
+.project-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  width: 800px;
+  height: 654px;
+  padding-left: 40px;
+  padding-top: 15px;
+}
+.project-container div {
+  background-color: white;
+  border: 1px solid rgb(227, 244, 244);
+  padding: 15px;
+  text-align: left;
+  border-radius: 10px;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2 );
+}
+
+.main-content{
+    background-color: rgb(227, 244, 244);
+    height: 122%;
+}
+
+.side-information-container {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  margin-left: 35px;
+  height: 690px;
+}
+
+hr{
+   width: fit-content;
+   border: none;
+   border-top: 1px solid lightgray;
+}
+.announcement-container{
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 1px solid rgb(227, 244, 244);
+    background-color: white;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2 );
+}
+    
+.announcement-container div {
+  background-color: white;
+  width: 380px;
+  padding: 10px;
+  height: 100px;
+  margin-left: 7px;
+}
+ 
+.main-content-information{
+    display: flex;
+    flex-direction: row;
+    height: 94%;
+}
+
+.trending-container{
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  height: 320px;
+  margin-top: 30px;
+}
+
+.trending-items div {
+  background-color: white;
+  width: 375px;
+  padding: 10px;
+  text-align: left;  
+  font-size: 30px;
+  margin-left: 10px;
+  
+}
+
+.trending-items{
+    margin-top: 20px;
+    border: 1px solid rgb(227, 244, 244);
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    height: 260px;
+    border-radius: 10px;
+    background-color: white;
+}
+
